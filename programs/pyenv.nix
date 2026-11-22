@@ -2,5 +2,8 @@
 
 {
   # Enable pyenv
-  programs.pyenv.enable = true;
+  programs.pyenv = {
+    enable = true;
+    enableZshIntegration = true;
+  };
 }
